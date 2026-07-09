@@ -1,11 +1,11 @@
 {
   "plugins": {
     "2077_theme.nvim": {
-      "rev": "5bfb6ceceb9233ebb011ee81fdfb8ebcfd3d6028",
+      "rev": "f6838161ac3e5fd36b0809b2397c4413032df753",
       "src": "https://github.com/YBJ-UP/2077_theme.nvim"
     },
     "blink.cmp": {
-      "rev": "26ec6f0a1a8101eb134f8b8568d6099be015fe70",
+      "rev": "9dcb1f3a9164f10c8950a790aace576f2e89dc78",
       "src": "https://github.com/saghen/blink.cmp"
     },
     "blink.lib": {
@@ -21,11 +21,11 @@
       "src": "https://github.com/nvimdev/dashboard-nvim"
     },
     "gitsigns.nvim": {
-      "rev": "2038c666bd9d8a0b7349a0b6ee00dc83104b9ecf",
+      "rev": "eb60cc7b94c46005237fd34170d76f3a089a90aa",
       "src": "https://github.com/lewis6991/gitsigns.nvim"
     },
     "godotdev.nvim": {
-      "rev": "ad3881a4da12ed9e4a1032fa920d872ff6dd9c49",
+      "rev": "b9f72e599f8d15f80236c07802053a504c95e229",
       "src": "https://github.com/Mathijs-Bakker/godotdev.nvim"
     },
     "lazydocker.nvim": {
@@ -41,11 +41,11 @@
       "src": "https://github.com/nvim-lualine/lualine.nvim"
     },
     "markview.nvim": {
-      "rev": "301e431c7b618235f5447d54465c70934bd33668",
+      "rev": "41ecde17c96941fb5b7c97995a10712738e85efe",
       "src": "https://github.com/OXY2DEV/markview.nvim"
     },
     "mason-lspconfig.nvim": {
-      "rev": "21c5b3ebeaa0412e28096bb0701434c51c1fbf76",
+      "rev": "47059d71b42d74b0a1e9f61c1d99d301039c3b5b",
       "src": "https://github.com/mason-org/mason-lspconfig.nvim"
     },
     "mason.nvim": {
@@ -53,7 +53,7 @@
       "src": "https://github.com/mason-org/mason.nvim"
     },
     "mini.nvim": {
-      "rev": "bf8169f3e518be8de3f88073ace37d91f576cb04",
+      "rev": "928971c3cfe99ddf29659acc31214cfa836fabe4",
       "src": "https://github.com/nvim-mini/mini.nvim"
     },
     "noice.nvim": {
@@ -65,7 +65,7 @@
       "src": "https://github.com/MunifTanjim/nui.nvim"
     },
     "nvim-dap": {
-      "rev": "531771530d4f82ad2d21e436e3cc052d68d7aebb",
+      "rev": "9e848e09a697ee95302a3ef2dd43fd6eb709e570",
       "src": "https://github.com/mfussenegger/nvim-dap"
     },
     "nvim-dap-ui": {
@@ -73,7 +73,7 @@
       "src": "https://github.com/rcarriga/nvim-dap-ui"
     },
     "nvim-lspconfig": {
-      "rev": "fef8b117ad5fb73943913f444f22065c4b834a60",
+      "rev": "d224a1920728ba129880efc700d4a0180ac4ecbb",
       "src": "https://github.com/neovim/nvim-lspconfig"
     },
     "nvim-notify": {
@@ -81,7 +81,7 @@
       "src": "https://github.com/rcarriga/nvim-notify"
     },
     "nvim-tree.lua": {
-      "rev": "fb343438d49fba8c35ecc4829d66fca7a1f0ed3d",
+      "rev": "a797d5e20133fc031fba4aa7d1272f5b1d950a1c",
       "src": "https://github.com/nvim-tree/nvim-tree.lua"
     },
     "nvim-treesitter": {
@@ -93,7 +93,7 @@
       "src": "https://github.com/windwp/nvim-ts-autotag"
     },
     "nvim-web-devicons": {
-      "rev": "dfbfaa967a6f7ec50789bead7ef87e336c1fa63c",
+      "rev": "dad71387de386a946b123079d0e53f23028f3abd",
       "src": "https://github.com/nvim-tree/nvim-web-devicons"
     },
     "plenary.nvim": {
@@ -101,7 +101,7 @@
       "src": "https://github.com/nvim-lua/plenary.nvim"
     },
     "terminal_plus.nvim": {
-      "rev": "bf3c11fe4946bca500664d63a70648c0fef467e4",
+      "rev": "9ead3667a8e1fc79f2b2923d23de94a5e15501ff",
       "src": "https://github.com/YBJ-UP/terminal_plus.nvim"
     },
     "toggleterm.nvim": {
@@ -109,7 +109,7 @@
       "src": "https://github.com/akinsho/toggleterm.nvim"
     },
     "transparent.nvim": {
-      "rev": "d1335d9eb27bef375180fb93b50c2318add11f14",
+      "rev": "53b10604da91acc570159bdb617e38b759aad5b0",
       "src": "https://github.com/YBJ-UP/transparent.nvim"
     },
     "which-key.nvim": {
