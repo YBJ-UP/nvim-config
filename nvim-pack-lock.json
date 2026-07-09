@@ -109,7 +109,7 @@
       "src": "https://github.com/akinsho/toggleterm.nvim"
     },
     "transparent.nvim": {
-      "rev": "53b10604da91acc570159bdb617e38b759aad5b0",
+      "rev": "bc13d235559f85a6494147528b64b3a91233641e",
       "src": "https://github.com/YBJ-UP/transparent.nvim"
     },
     "which-key.nvim": {
