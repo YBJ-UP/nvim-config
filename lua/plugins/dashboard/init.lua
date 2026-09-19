@@ -33,17 +33,17 @@ require("dashboard").setup(
 		theme = "doom",
 
 		config = {
-			header = titles.eye2,
+			header = titles.angel,
 
 			center = {
-				item('', 'Explorar directorio', 'e', 'SPC e', 'NvimTreeToggle'),
-				item('󰥩', 'Buscar archivos', 'f', 'SPC f', 'Pick files'),
+				item('', 'Explorador', 'e', 'SPC e', 'NvimTreeToggle'),
+				item('󰥩', 'Archivos', 'f', 'SPC f', 'Pick files'),
 				item('󰦨', 'Grep', 'w', 'SPC gr', 'Pick grep_live'),
 				-- item('󰋗', 'Ayuda',					'h', 'SPC h', 'Pick help'),
 				item('󰋗', 'Ayuda', 'h', 'SPC ?', which.show),
 				-- item('', 'Terminal',				't', 'SPC t', term.open_term),
 				item('', 'Git', 'g', 'SPC g', 'LazyGitCurrentFile'),
-				item('', 'Proyectos', 'p', '', 'cd ~/Proyectos | NvimTreeToggle'),
+				item('', 'Proyectos', 'p', '', 'cd ~/Projects | NvimTreeToggle'),
 				-- item('', 'Docker',					'd', 'SPC ld', docker.open_docker),
 				-- item('', 'Mason',					'm', 'SPC m', 'Mason'),
 				item('', 'Directorio actual', 'c', '', 'pwd'),
