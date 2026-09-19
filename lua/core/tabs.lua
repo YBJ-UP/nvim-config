@@ -50,7 +50,7 @@ end
 
 -- Enhanced keybindings
 vim.keymap.set('n', '<leader>ton', open_file_in_tab, { desc = 'Open file in new tab' })
-vim.keymap.set('n', '<C-w>', ':tabclose<CR>', { desc = 'Close tab' })
+vim.keymap.set('n', '<C-w>', ':bd<CR>', { desc = 'Close tab' })
 vim.keymap.set('n', '<C-t>', duplicate_tab, { desc = 'Duplicate current tab' })
 vim.keymap.set('n', '<C-S-t>', close_tabs_right, { desc = 'Close tabs to the right' })
 vim.keymap.set('n', '<C-A-t>', close_tabs_left, { desc = 'Close tabs to the left' })
