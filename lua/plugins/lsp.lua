@@ -7,7 +7,8 @@ vim.pack.add(
 		{ src = "https://github.com/saghen/blink.cmp" },          -- blink.cmp depende de blink.lib
 
 		{ src = 'https://github.com/nvim-treesitter/nvim-treesitter' }, -- autotag depende de tree sitter
-		{ src = 'https://github.com/windwp/nvim-ts-autotag' }
+		{ src = 'https://github.com/windwp/nvim-ts-autotag' },
+		{ src = 'https://github.com/mrcjkb/rustaceanvim' }
 	}
 )
 

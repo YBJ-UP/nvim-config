@@ -100,6 +100,10 @@
       "rev": "74b06c6c75e4eeb3108ec01852001636d85a932b",
       "src": "https://github.com/nvim-lua/plenary.nvim"
     },
+    "rustaceanvim": {
+      "rev": "be494ac913429de3ee76f42691dab5c05c8fd02f",
+      "src": "https://github.com/mrcjkb/rustaceanvim"
+    },
     "terminal_plus.nvim": {
       "rev": "9ead3667a8e1fc79f2b2923d23de94a5e15501ff",
       "src": "https://github.com/YBJ-UP/terminal_plus.nvim"
