@@ -41,6 +41,8 @@ vim.lsp.enable("lua_ls")
 
 vim.lsp.enable("nil_ls")
 
+vim.lsp.enable("pyright")
+
 vim.api.nvim_create_autocmd("LspAttach", {
 	group = vim.api.nvim_create_augroup("lsp", { clear = true }),
 	callback = function(args)
