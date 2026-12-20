@@ -2,6 +2,7 @@ require("core.keymaps")
 require("core.settings")
 require("core.tabs")
 require("core.functions")
+require("core.folding")
 require("core.godotdevtui.godotdevtui").setup()
 require("core.buffers")
 
