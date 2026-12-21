@@ -5,8 +5,7 @@ vim.opt.fillchars = { fold = ' ' }
 
 function _G.setFoldText()
 	local fmt = vim.fn.getline(vim.v.foldstart) .. ' ... ' .. vim.fn.getline(vim.v.foldend):gsub("^%s*", "")
-	return string.rep(' ', vim.o.columns - string.len(fmt) - 8) .. fmt
-	-- why tf is it off by 6 spaces this sum bs, extra 2 for minor padding
+	return fmt
 end
 
 -- function _G.getPotionFold()
